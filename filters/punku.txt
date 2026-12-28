@@ -1,0 +1,8 @@
+! Title: Punku filters
+! Expires: 5 days
+! Description: Fixes for Punku that the other lists don't have.
+! Homepage: https://github.com/nivek-sh/punku-filters
+! License: https://github.com/nivek-sh/punku-filters/blob/main/LICENSE
+!
+! Every filter needs a comment that says why it's here, with a link if there's one.
+! A filter that would be useful to everyone belongs in uBlock's or EasyList's lists.

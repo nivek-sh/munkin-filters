@@ -1,0 +1,28 @@
+[
+  {
+    "s": "cobalt",
+    "ts": ["co", "cobalt"],
+    "u": "https://cobalt.tools/#{{{s}}}"
+  },
+  {
+    "s": "Kagi",
+    "ts": ["k", "kagi"],
+    "u": "https://kagi.com/search?q={{{s}}}"
+  },
+  {
+    "s": "Kagi Translate",
+    "ts": ["kt", "tr", "ktr", "kagit"],
+    "u": "https://translate.kagi.com/?from=auto&text={{{s}}}"
+  },
+  {
+    "s": "Kagi Assistant",
+    "ts": ["kai", "kaa", "kag", "kga", "kassistant"],
+    "u": "https://kagi.com/assistant?q={{{s}}}",
+    "sc": "AI Chatbots"
+  },
+  {
+    "s": "Punku Code",
+    "ts": ["punku"],
+    "u": "https://github.com/search?type=code&q=repo:nivek-sh/punku-browser+{{{s}}}"
+  }
+]
