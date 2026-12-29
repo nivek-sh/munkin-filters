@@ -21,8 +21,8 @@
     "sc": "AI Chatbots"
   },
   {
-    "s": "Punku Code",
-    "ts": ["punku"],
-    "u": "https://github.com/search?type=code&q=repo:nivek-sh/punku-browser+{{{s}}}"
+    "s": "Munkin Code",
+    "ts": ["munkin"],
+    "u": "https://github.com/search?type=code&q=repo:nivek-sh/munkin-browser+{{{s}}}"
   }
 ]

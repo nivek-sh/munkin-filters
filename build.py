@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Writes what Punku downloads into site/:
+"""Writes what Munkin downloads into site/:
 
   assets.json   uBlock Origin's catalogue of filter lists, plus our own list
-  punku.txt     our own list
+  munkin.txt    our own list
   bangs.json    Kagi's bangs, in the format that the browser reads
 """
 
@@ -18,14 +18,14 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent
 SITE = ROOT / 'site'
-BASE_URL = 'https://nivek-sh.github.io/punku-filters/'
+BASE_URL = 'https://nivek-sh.github.io/munkin-filters/'
 
 # The browser says which uBlock Origin it has, so the catalogue always matches.
-DEPS_URL = 'https://raw.githubusercontent.com/nivek-sh/punku-browser/punku/deps.ini'
+DEPS_URL = 'https://raw.githubusercontent.com/nivek-sh/munkin-browser/munkin/deps.ini'
 CATALOGUE_URL = 'https://raw.githubusercontent.com/imputnet/uBlock/refs/tags/%s/assets/assets.json'
 BANGS_REPO = 'kagisearch/bangs'
 
-OWN_LIST = 'punku-filters'
+OWN_LIST = 'munkin-filters'
 CATEGORIES = {'AI Chatbots': 'ai'}
 FLAGS = {
     'open_base_path': 1,
@@ -67,9 +67,9 @@ def build_catalogue():
             catalogue[OWN_LIST] = {
                 'content': 'filters',
                 'group': 'default',
-                'title': 'Punku filters',
-                'contentURL': [BASE_URL + 'punku.txt', 'assets/punku/punku.txt'],
-                'supportURL': 'https://github.com/nivek-sh/punku-filters',
+                'title': 'Munkin filters',
+                'contentURL': [BASE_URL + 'munkin.txt', 'assets/munkin/munkin.txt'],
+                'supportURL': 'https://github.com/nivek-sh/munkin-filters',
             }
         catalogue[key] = entry
     require(OWN_LIST in catalogue, 'there was no place for our own list')
@@ -160,7 +160,7 @@ def main():
     (SITE / 'assets.json').write_text(
         json.dumps(catalogue, ensure_ascii=False, indent=1) + '\n', 'utf-8', newline='\n')
     (SITE / 'bangs.json').write_text(bangs, 'utf-8', newline='\n')
-    shutil.copyfile(ROOT / 'filters' / 'punku.txt', SITE / 'punku.txt')
+    shutil.copyfile(ROOT / 'filters' / 'munkin.txt', SITE / 'munkin.txt')
 
 
 if __name__ == '__main__':
